@@ -67,6 +67,14 @@ The PTDF computation also requires the use of Generation and Load Shift Keys (GL
 
 The boundaries taken into account in the PTDF computation are adapted to handle the Advanced Hybrid Coupling (AHC) hubs defined in the F327.
 
+### Specific elements
+
+#### Point-to-point German internal HVDCs
+
+Point-to-point German internal HVDCs are modeled via generators (one at each end of each link). This is described as internalHvdcs 
+inside the virtual hubs, described in the [OpenRAO documentation](https://powsybl.readthedocs.io/projects/openrao/en/stable/input-data/specific-input-data/virtual-hubs.html#internal-hvdcs).
+The CRAC creation parameters have also to be updated, as described [here](https://powsybl.readthedocs.io/projects/openrao/en/stable/input-data/crac/creation-parameters.html#internal-hvdcs).
+
 ## Output data postprocessing
 
 ### Generation of F303 (FlowBasedConstraintDocument)
