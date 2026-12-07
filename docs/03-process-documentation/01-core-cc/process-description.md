@@ -43,7 +43,7 @@ The balancing logic in Core CC follows the compensation on all loads, so that th
 To reach this objective, the input network of the NRAO is a DC balanced CGM (F139). The preventive remedial actions (PRAs) 
 selected by the NRAO are then applied on the AC balanced network (F119) for the export of the F304 document.
 
-if the DC CGM is not available, the NRAO will be performed on the AC CGM as fallback strategy.
+If the DC CGM is not available, the NRAO will be performed on the AC CGM as fallback strategy.
 
 ### Loop-flows
 
@@ -66,6 +66,14 @@ As the objective function of the NRAO is MAX_MIN_RELATIVE_MARGIN, the PTDFs (Pow
 The PTDF computation also requires the use of Generation and Load Shift Keys (GLSKs).
 
 The boundaries taken into account in the PTDF computation are adapted to handle the Advanced Hybrid Coupling (AHC) hubs defined in the F327.
+
+### Specific elements
+
+#### Point-to-point German internal HVDCs
+
+Point-to-point German internal HVDCs are modeled via generators (one at each end of each link). This is described as internalHvdcs 
+inside the virtual hubs, described in the [OpenRAO documentation](https://powsybl.readthedocs.io/projects/openrao/en/stable/input-data/specific-input-data/virtual-hubs.html#internal-hvdcs).
+The CRAC creation parameters have also to be updated, as described [here](https://powsybl.readthedocs.io/projects/openrao/en/stable/input-data/crac/creation-parameters.html#internal-hvdcs).
 
 ## Output data postprocessing
 
