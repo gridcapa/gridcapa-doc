@@ -121,6 +121,14 @@ Where:
 
 The F303 (FlowBasedConstraintDocument) file is an xml file containing the list of selected remedial actions and CNECs corresponding to curative states.
 
+It follows the naming convention: 22XCORESO------S_10V1001C--00236Y_CORE-FB-B06A01-303_**YYYYMMDD**-F303-**VV**.xml.
+
+Where:
+- **YYYY** is the year of the timestamp
+- **MM** is the month of the timestamp
+- **DD** is the day of the timestamp in the month
+- **VV** is the file version.
+
 ### Networks with PRAs (F304)
 
 The F304 file is a zip file containing all post-RAO networks corresponding to the initial network with applied PRAs and a CGM header.
@@ -138,22 +146,15 @@ Where:
 
 ### RaoResponse file (F305)
 
-The F305 file is an xml file containing the URL of the F299, F303 and F304 files for each timestamp.
+The F305 file is an xml file containing the URL of the F299, F303 and F304 files for each timestamp. 
+It follows the generic output file naming convention described above.
 
 ### Metadata (F341)
 
-The F341 file is a json file containing the list of computation durations and hourly computation status.
+The F341 file is a csv file containing the list of computation durations and hourly computation status.
 These individual metadata files are used to perform sanity checks and to gather general metadata information: end-to-end computation durations, overall status.
 
-It follows the naming convention: **YYYYMMDD_hhmm**_METADATA-**VV**.json.
-
-Where:
-- **YYYY** is the year of the timestamp
-- **MM** is the month of the timestamp
-- **DD** is the day of the timestamp in the month
-- **hh** is the hour of the timestamp
-- **mm** is the minute the timestamp (usually 30)
-- **VV** is the file version.
+It follows the generic output file naming convention described above.
 
 ### Logs (F342)
 
