@@ -118,7 +118,7 @@ A contingency is defined by a `Contingency_Series` inside a `Series` (typically 
 ### Example: Simple Line Outage
 
 #### Operational Need
-Simulate the trip of the 400 kV tie-line Baixas – Vic (network ID: `_363fc03a-2307-5959-20f7-38c771355440`).
+Simulate the trip of the 400 kV tie-line Baixas – Vic (network ID: `_12345678-abce-abcd-abcd-123456789012`).
 
 #### XML snippet
 
@@ -127,7 +127,7 @@ Simulate the trip of the 400 kV tie-line Baixas – Vic (network ID: `_363fc03a-
     <mRID>REE-RTE-Co-1</mRID>
     <name>N-1 BAIXAS-VIC</name>
     <RegisteredResource>
-        <mRID codingScheme="A02">_363fc03a-2307-5959-20f7-38c771355440</mRID>
+        <mRID codingScheme="A02">_12345678-abce-abcd-abcd-123456789012</mRID>
         <name>VICXVI BA111 400</name>
         <in_Domain.mRID codingScheme="A01">10YES-REE------0</in_Domain.mRID>
         <out_Domain.mRID codingScheme="A01">10YFR-RTE------C</out_Domain.mRID>
@@ -187,8 +187,8 @@ Monitored elements are defined inside `Monitored_Series` blocks (typically in `S
 #### Operational need
 Monitor the 225 kV line Cantegrit – Mouguerre in both directions:
 - Basecase ($N$): 100% of PATL (`P1`)
-- After Automatic RA: 2227.75 A (`AMP`)
-- After Curative RA: 1890 A (`AMP`)
+- After Automatic RA: 3227.05 A (`AMP`)
+- After Curative RA: 1910 A (`AMP`)
 
 #### XML snippet
 
@@ -212,13 +212,13 @@ Monitor the 225 kV line Cantegrit – Mouguerre in both directions:
         <Measurements>
             <measurementType>A12</measurementType>
             <unitSymbol>AMP</unitSymbol>
-            <analogValues.value>2227.75</analogValues.value>
+            <analogValues.value>3227.05</analogValues.value>
         </Measurements>
         <!-- Post-Curative limit (1890 A) -->
         <Measurements>
             <measurementType>A13</measurementType>
             <unitSymbol>AMP</unitSymbol>
-            <analogValues.value>1890</analogValues.value>
+            <analogValues.value>1910</analogValues.value>
         </Measurements>
     </RegisteredResource>
 </Monitored_Series>
@@ -276,7 +276,7 @@ Remedial actions are defined in `RemedialAction_Series` (typically in `Series` w
 PST range actions allow the optimizer to choose any tap between a minimum and maximum value.
 
 #### Operational need
-REE allows optimizing the Arkale PST tap between tap 1 and tap 33 as a preventive remedial action (PST network ID: `_e071a1d4-fef5-1bd9-5278-d195c5597b6e`).
+REE allows optimizing the Arkale PST tap between tap 1 and tap 33 as a preventive remedial action (PST network ID: `_12345678-abce-abcd-abcd-123456789012`).
 
 #### XML snippet
 
@@ -291,7 +291,7 @@ REE allows optimizing the Arkale PST tap between tap 1 and tap 33 as a preventiv
         <mRID codingScheme="A01">10XES-REE------E</mRID>
     </Party_MarketParticipant>
     <RegisteredResource>
-        <mRID codingScheme="A02">_e071a1d4-fef5-1bd9-5278-d195c5597b6e</mRID>
+        <mRID codingScheme="A02">_12345678-abce-abcd-abcd-123456789012</mRID>
         <name>ARKALE1220220</name>
         <pSRType.psrType>A06</pSRType.psrType>
         <marketObjectStatus.status>A26</marketObjectStatus.status>
@@ -427,7 +427,7 @@ Monitor lines `BAIXAS - VIC 400kV` and `Argia - Mouguerre 2` specifically after 
         <mRID>REE-RTE-Co-4</mRID>
         <name>N-1 ARGIA - HERNANI</name>
         <RegisteredResource>
-            <mRID codingScheme="A02">_0b3075b2-7980-988a-224b-407447636928</mRID>
+            <mRID codingScheme="A02">_12345678-abce-abcd-abcd-123456789012</mRID>
         </RegisteredResource>
     </Contingency_Series>
     <!-- Monitored Element 1 -->
@@ -440,7 +440,7 @@ Monitor lines `BAIXAS - VIC 400kV` and `Argia - Mouguerre 2` specifically after 
             <Measurements>
                 <measurementType>A07</measurementType>
                 <unitSymbol>AMP</unitSymbol>
-                <analogValues.value>2309</analogValues.value>
+                <analogValues.value>3209</analogValues.value>
             </Measurements>
         </RegisteredResource>
     </Monitored_Series>
@@ -477,7 +477,7 @@ REE allows automatic tripping of generator `TRIP GEN 2485-1I` in case of overloa
         <mRID>REE-Co-10</mRID>
         <name>LA SERNA-MAGALLON-1 400 kV</name>
         <RegisteredResource>
-            <mRID codingScheme="A02">_68c74a71-224a-245f-0b52-eac5045761eb</mRID>
+            <mRID codingScheme="A02">_12345678-abce-abcd-abcd-123456789012</mRID>
         </RegisteredResource>
     </Contingency_Series>
     <!-- Contingency 2 -->
@@ -485,7 +485,7 @@ REE allows automatic tripping of generator `TRIP GEN 2485-1I` in case of overloa
         <mRID>REE-Co-11</mRID>
         <name>SANTA ENGRACIA-BARCINA-1 400 kV</name>
         <RegisteredResource>
-            <mRID codingScheme="A02">_6a5d4cdf-2214-ef79-5ede-33651ce82f05</mRID>
+            <mRID codingScheme="A02">_12345678-abce-abcd-abcd-123456789013</mRID>
         </RegisteredResource>
     </Contingency_Series>
     <!-- Automatic Remedial Action -->
@@ -522,7 +522,7 @@ REE allows using preventive bus splitting `SPLIT CARMONA 220 kV` to solve any ov
         <applicationMode_MarketObjectStatus.status>A18</applicationMode_MarketObjectStatus.status>
         <availability_MarketObjectStatus.status>A39</availability_MarketObjectStatus.status>
         <RegisteredResource>
-            <mRID codingScheme="A02">_86418b17-1d45-6188-7450-62bbc27e562e</mRID>
+            <mRID codingScheme="A02">_12345678-abce-abcd-abcd-123456789014</mRID>
             <pSRType.psrType>A07</pSRType.psrType>
             <marketObjectStatus.status>A21</marketObjectStatus.status>
         </RegisteredResource>
@@ -558,7 +558,7 @@ Angle constraints supervise angular differences between two substations in curat
         <name>Angle Cartelle - Alto Lindoso</name>
         <businessType>B87</businessType>
         <measurement_Unit.name>DD</measurement_Unit.name>
-        <quantity.quantity>30</quantity.quantity>
+        <quantity.quantity>35</quantity.quantity>
         <RegisteredResource>
             <mRID codingScheme="A02">_CARTELLE_VL_ID</mRID>
             <marketObjectStatus.status>A46</marketObjectStatus.status> <!-- Exporting -->
