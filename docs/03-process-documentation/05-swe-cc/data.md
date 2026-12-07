@@ -44,7 +44,7 @@ Where:
 - **YYYY** is the timestamp year
 - **MM** is the timestamp month
 - **DD** is the timestamp day in month
-- **bbb** is the file business version or sequence number (e.g. 001)
+- **bbb** is the file version.
 
 The CRAC is in CIM format, described in the [related OpenRAO documentation](https://powsybl.readthedocs.io/projects/openrao/en/latest/input-data/crac/cim.html).
 
@@ -56,7 +56,7 @@ Where:
 - **YYYY** is the timestamp year
 - **MM** is the timestamp month
 - **DD** is the timestamp day in month
-- **bbb** is the file business version or sequence number (e.g. 001)
+- **bbb** is the file version.
 
 The GLSK is in CIM format, described in the [related OpenRAO documentation](https://powsybl.readthedocs.io/projects/entsoe/en/v2.10.0/glsk/glsk-cim.html).
 

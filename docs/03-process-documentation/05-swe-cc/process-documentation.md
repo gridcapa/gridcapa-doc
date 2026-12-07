@@ -185,7 +185,7 @@ Angle monitoring is the process to check if angle constraints (i.e. limitation o
 The angle constraint represents the physical limit that would make it possible to correctly close back a line after a trip occured.
 If the voltage angle difference is too high, an automaton would disconnect the line automatically.
 
-During the dichotomy, this process is run at each step on PT->ES and ES->PT directions when the RAO flow is secure, to assess whether the step is fully secure.
+During the dichotomy, this process is run at each step on PT->ES and ES->PT directions when the RAO flow is secure.
 
 Angle constraints are defined as _AdditionalConstraints_Series_ in CIM CRAC.
 
