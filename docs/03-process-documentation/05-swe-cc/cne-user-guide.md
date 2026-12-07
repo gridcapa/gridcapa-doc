@@ -473,7 +473,7 @@ When angle monitoring is configured in the CRAC, angle constraints are exported 
 <AdditionalConstraint_Series>
     <mRID>REN-AC-2</mRID>
     <businessType>B87</businessType>
-    <name>Angle-ALTO-LINDOSO-CARTELLE-EXPORT</name>
+    <name>Angle-cnec-EXPORT</name>
     <quantity.quantity>-39.8</quantity.quantity>
 </AdditionalConstraint_Series>
 ```
@@ -518,7 +518,7 @@ Below is an excerpt illustrating the structure of a complete SWE CNE document, s
                 <position>1</position>
                 <!-- Basecase B56: Applied Preventive Remedial Actions -->
                 <Constraint_Series>
-                    <mRID>6495270-91d7-4e19-bdba-b1e2f11cd59e</mRID>
+                    <mRID>6495270-91d7-eeee-aaa-123456789012</mRID>
                     <businessType>B56</businessType>
                     <RemedialAction_Series>
                         <mRID>PRA_1@-7@</mRID>
@@ -536,7 +536,7 @@ Below is an excerpt illustrating the structure of a complete SWE CNE document, s
                 </Constraint_Series>
                 <!-- Contingency B56: Applied Auto / Curative RAs -->
                 <Constraint_Series>
-                    <mRID>512172b-361c-44cc-8100-dc531f328ee3</mRID>
+                    <mRID>512172b-361c-44cc-8100-3456789012345</mRID>
                     <businessType>B56</businessType>
                     <Contingency_Series>
                         <mRID>Co-1</mRID>
@@ -550,7 +550,7 @@ Below is an excerpt illustrating the structure of a complete SWE CNE document, s
                 </Constraint_Series>
                 <!-- Basecase B57: Monitored flows, PATL & PRA references -->
                 <Constraint_Series>
-                    <mRID>604e063-9929-4da9-a96d-bc4c088d19f6</mRID>
+                    <mRID>604e063-9929-4da9-a96d-123456789012</mRID>
                     <businessType>B57</businessType>
                     <Monitored_Series>
                         <mRID>CNEC-1</mRID>
@@ -582,7 +582,7 @@ Below is an excerpt illustrating the structure of a complete SWE CNE document, s
                 </Constraint_Series>
                 <!-- Contingency B57: Monitored flows, post-contingency thresholds & all active RA references -->
                 <Constraint_Series>
-                    <mRID>cc05136-a928-485b-858e-aa7804881337</mRID>
+                    <mRID>cc05136-a928-485b-858e-123456789012</mRID>
                     <businessType>B57</businessType>
                     <Contingency_Series>
                         <mRID>Co-1</mRID>
