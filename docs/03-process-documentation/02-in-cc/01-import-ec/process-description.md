@@ -81,7 +81,7 @@ $$SF_{reduced}(\textrm{country}) = \frac{NTC_{ref}(\textrm{country})-P_\textrm{m
 ### Modified CGM export
 The initial UCTE network file that has been imported from the CGM input file is modified by several pre-processing steps. This modified CGM must be used as the network object throughout the entire capacity calculation process.
 
-The modified network is exported in XIIDM format to be shared by GridCapa microservices. It is saved as an artifact of the task on MinIO at the path **IN/IMPORT_EC/\<process_type\>/\<year\>/\<month\>/\<day\>/\<hour\>_\<minute\>/ARTIFACTS/network_pre_processed.xiidm**.
+The modified network is exported in XIIDM format to be shared by GridCapa microservices. It is saved as an artifact of the task on MinIO at the path **CSE/IMPORT_EC/\<process_type\>/\<year\>/\<month\>/\<day\>/\<hour\>_\<minute\>/ARTIFACTS/network_pre_processed.xiidm**.
 
 ## Initial shift to previous NTC
 The initial shift is an operation performed before the dichotomy process that aims to upgrade the input network from the Vulcanus exchange level to the NTC level.
@@ -153,8 +153,8 @@ In case of loadflow divergence (either before or after shift), the process is co
 ### Initial CGM Export
 The initial CGM network file output is the result of the initial shift to reference NTC.
 
-- **For D2CC**, it is exported in UCTE format to be retrievable through the GridCapa UI as an output. It can also be retrieved as an output of the task on MinIO at the path **IN/IMPORT_EC/D2CC/\<year\>/\<month\>/\<day\>/\<hour\>_\<minute\>/OUTPUTS/\<year\>\<month\>\<day\>_\<hour\>\<minute\>_2D\<dayOfWeek\>_CO_CSE1.uct**.
-- **For IDCC**, it is exported in UCTE format to be retrievable through the GridCapa UI as an output. It can also be retrieved as an output of the task on MinIO at the path **IN/IMPORT_EC/IDCC/\<year\>/\<month\>/\<day\>/\<hour\>_\<minute\>/OUTPUTS/\<year\>\<month\>\<day\>_\<hour\>\<minute\>_\<generationHour\>\<dayOfWeek\>_Initial_CSE1.uct**.
+- **For D2CC**, it is exported in UCTE format to be retrievable through the GridCapa UI as an output. It can also be retrieved as an output of the task on MinIO at the path **CSE/IMPORT_EC/D2CC/\<year\>/\<month\>/\<day\>/\<hour\>_\<minute\>/OUTPUTS/\<year\>\<month\>\<day\>_\<hour\>\<minute\>_2D\<dayOfWeek\>_CO_CSE1.uct**.
+- **For IDCC**, it is exported in UCTE format to be retrievable through the GridCapa UI as an output. It can also be retrieved as an output of the task on MinIO at the path **CSE/IMPORT_EC/IDCC/\<year\>/\<month\>/\<day\>/\<hour\>_\<minute\>/OUTPUTS/\<year\>\<month\>\<day\>_\<hour\>\<minute\>_\<generationHour\>\<dayOfWeek\>_Initial_CSE1.uct**.
 
 ## Dichotomy
 ### Initial step (initial Italian import)
