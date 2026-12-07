@@ -48,6 +48,10 @@ Where:
 
 The CRAC is in CIM format, described in the [related OpenRAO documentation](https://powsybl.readthedocs.io/projects/openrao/en/latest/input-data/crac/cim.html).
 
+The implementation of the format for the process is defined in the [CIM CRAC user guide](/docs/03-process-documentation/06-special-features/crac-user-guide.md).
+
+The implementation of the format for the process is defined in the [CIM CNE user guide](/docs/03-process-documentation/06-special-features/cne-user-guide.md).
+
 ### GLSK
 
 The merged GLSK file must be named as follows: 10VCORSWEPR-ENDE_18V0000000005KUU_SWE-GLSK-B22-A48-F008\_**YYYYMMDD**-**bbb**.xml
