@@ -1,31 +1,8 @@
 ---
-sidebar_position: 1
+sidebar_position: 2
 ---
 
-# CIM CRAC user guide for SWE
-
-## Acronyms
-
-| Acronym | Description |
-|---------|-------------|
-| UID | Unique Identifier (`mRID`) |
-| f | Facultative (Optional) |
-| RA | Remedial Action |
-| MR / CNEC | Monitored Resource / Critical Network Element with Contingency |
-| MNEC | Monitored Network Element with Contingency (monitored without optimization) |
-| Co | Contingency |
-| CS | Constraint Series |
-| PST | Phase Shift Transformer |
-| HVDC | High Voltage Direct Current |
-| CCR | Capacity Calculation Region |
-| PRA | Preventive Remedial Action |
-| CRA | Curative Remedial Action |
-| SPS / Auto | Special Protection Scheme / Automatic Remedial Action |
-| PATL | Permanent Admissible Transmission Limit |
-| TATL | Temporary Admissible Transmission Limit |
-| FRM | Flow Reliability Margin |
-
----
+# CIM CRAC user guide (SWE)
 
 ## General introduction
 
@@ -630,3 +607,25 @@ Voltage constraints monitor minimum (`A10`) and maximum (`A11`) voltages at a su
 | | `C62` | Dimensionless (Tap) |
 | | `DD` | Degrees (°) |
 | | `KVT` | Kilovolts (kV) |
+
+
+## Acronyms
+
+| Acronym | Description |
+|---------|-------------|
+| UID | Unique Identifier (`mRID`) |
+| f | Facultative (Optional) |
+| RA | Remedial Action |
+| MR / CNEC | Monitored Resource / Critical Network Element with Contingency |
+| MNEC | Monitored Network Element with Contingency (monitored without optimization) |
+| Co | Contingency |
+| CS | Constraint Series |
+| PST | Phase Shift Transformer |
+| HVDC | High Voltage Direct Current |
+| CCR | Capacity Calculation Region |
+| PRA | Preventive Remedial Action |
+| CRA | Curative Remedial Action |
+| SPS / Auto | Special Protection Scheme / Automatic Remedial Action |
+| PATL | Permanent Admissible Transmission Limit |
+| TATL | Temporary Admissible Transmission Limit |
+| FRM | Flow Reliability Margin |

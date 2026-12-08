@@ -1,7 +1,7 @@
 ---
-sidebar_position: 4
+sidebar_position: 3
 ---
-# CIM CNE user guide
+# CIM CNE user guide (SWE)
 
 ## General introduction
 
