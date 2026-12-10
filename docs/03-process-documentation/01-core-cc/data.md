@@ -86,6 +86,21 @@ The values of the parameters for Core CC are defined in the [gridcapa-deployment
 Compared to this list, a few parameters might be modified during the computation, directly in the code.
 Others, if not defined, are set to the default values listed in the documentation.
 
+### CracCreationParameters
+
+The CracCreationParameters configuration contains the RA usage limits in curative for each TSO in the area. However, for CORE CC, these limits are set to inifity in the CracCreationParameters and they are defined in the F302 file.
+
+For more information, see the [OpenRAO documentation](https://powsybl.readthedocs.io/projects/openrao/en/stable/input-data/crac/creation-parameters.html#).
+
+The content is [here](
+https://github.com/farao-community/gridcapa-core-cc/blob/master/gridcapa-core-cc-app/src/main/resources/crac/cracCreationParameters.json).
+
+### Configmap
+
+The configmap contains specific configuration data for special network elements. However, for CORE CC, there is no functional topic defined in the file.
+
+The content is [here](https://github.com/farao-community/gridcapa-deployment/blob/master/k8s/bases/core-cc/core-cc-runner-configmap.yaml).
+
 ## Outputs
 
 ### Output file naming convention

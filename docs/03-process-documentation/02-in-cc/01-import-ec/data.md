@@ -263,11 +263,17 @@ Others, if not defined, are set to the default values listed in the documentatio
 The CracCreationParameters.json file contains the RA usage limits in curative for each TSO in the area.
 For more information, see the [OpenRAO documentation](https://powsybl.readthedocs.io/projects/openrao/en/stable/input-data/crac/creation-parameters.html#).
 
+The content is [here](
+https://github.com/farao-community/gridcapa-cse/blob/master/cse-cc-import-runner-app/src/main/resources/crac/cseCracCreationParameters.json).
+
 ### Configmap
 
 The configmap contains some data for particular network elements:
 - the references to the Mendrisio-Cagno merchant line in the input files,
 - the references to the PiSa HVDC line and associated remedial action in the input files.
+
+The content is [here for D2CC](https://github.com/farao-community/gridcapa-deployment/blob/master/k8s/bases/cse-import-ec-d2cc/cse-import-ec-d2cc-runner-configmap.yaml) and
+[here for IDCC](https://github.com/farao-community/gridcapa-deployment/blob/master/k8s/bases/cse-import-ec-idcc/cse-import-ec-idcc-runner-configmap.yaml).
 
 ## Outputs
 

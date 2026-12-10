@@ -120,9 +120,15 @@ The SwePreprocessorParameters.json file contains information for the creation of
 - ID of the elements of the equivalent model (groups, loads and AC lines),
 - some parameters.
 
+The content is [here](https://github.com/farao-community/gridcapa-swe/blob/master/gridcapa-swe-runner-app/src/main/resources/hvdc/SwePreprocessorParameters.json).
+
 ### Configmap
 
 The configmap contains the IDs of the PSTs that should be removed from the regulation.
+
+The content is [here for D2CC](https://github.com/farao-community/gridcapa-deployment/blob/master/k8s/bases/swe-d2cc/swe-d2cc-runner-configmap.yaml),
+[here for IDCC run 1](https://github.com/farao-community/gridcapa-deployment/blob/master/k8s/bases/swe-idcc/swe-idcc-runner-configmap.yaml) and
+[here for IDCC run 2](https://github.com/farao-community/gridcapa-deployment/blob/master/k8s/bases/swe-idcc-idcf/swe-idcc-idcf-runner-configmap.yaml).
 
 ## Outputs
 
